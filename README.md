@@ -59,7 +59,7 @@ Hay dos formas:
      - `GA4_PRIVATE_KEY` (si tu llave tiene \n, usa `\\n` en el valor)
   3. Despliega el repo a Netlify.
   4. Obtén la URL de la función `/.netlify/functions/ga4` y ponla como `VITE_GA4_PROXY_URL` en tu entorno del frontend.
-  5. En la UI (bloque "Fuentes de datos"), ingresa `Property ID`, rango de fechas y la `Proxy URL` si no usas env vars.
+  5. En la UI (bloque "Fuentes de datos"), ingresa `Property ID`, rango de fechas, `Evento reserva (GA4)` (por defecto `reserve_submit`) y la `Proxy URL` si no usas env vars.
 
 Ruta esperada de la función: `POST /.netlify/functions/ga4` con body `{ propertyId, startDate, endDate }`.
 

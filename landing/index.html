@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRM Lite - Transforma Tu Restaurante, Bar u Hotel en una Máquina de Fidelización</title>
+    <meta name="description" content="¿Cansado de perder clientes que nunca regresan? CRM Lite convierte cada visita en una oportunidad de crear clientes de por vida. Metodología PAS-E probada para la industria hotelera.">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="CRM Lite - Fideliza Clientes y Multiplica Ingresos">
+    <meta property="og:description" content="La solución CRM específica para restaurantes, bares y hoteles que convierte visitantes ocasionales en clientes leales.">
+    <meta property="og:type" content="website">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iIzNiODJmNiIgZD0iTTEyIDJMMTMuMDkgOC4yNkwyMCA5TDEzLjA5IDE1Ljc0TDEyIDIyTDEwLjkxIDE1Ljc0TDQgOUwxMC45MSA4LjI2TDEyIDJ6Ii8+PC9zdmc+">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-icon">⚡</span>
+                    Metodología PAS-E probada en +500 establecimientos
+                </div>
+                
+                <h1 class="hero-title">
+                    ¿Tu Restaurante Pierde <span class="highlight">67% de sus Clientes</span> Después de la Primera Visita?
+                </h1>
+                
+                <p class="hero-subtitle">
+                    Cada noche, mientras cierras tu establecimiento, decenas de clientes que disfrutaron su experiencia se desvanecen para siempre. <strong>CRM Lite cambia esa historia</strong> — convierte cada visita en el inicio de una relación que multiplica tus ingresos.
+                </p>
+                
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-number">284%</div>
+                        <div class="stat-label">Aumento promedio en retención</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">45 días</div>
+                        <div class="stat-label">Para ver resultados medibles</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">€127</div>
+                        <div class="stat-label">Valor promedio por cliente retenido</div>
+                    </div>
+                </div>
+                
+                <div class="hero-cta">
+                    <button class="btn-primary" onclick="scrollToForm()">
+                        Descubre Cómo Funciona (Gratis)
+                    </button>
+                    <a href="#" class="btn-whatsapp" id="whatsapp-btn">
+                        <span class="whatsapp-icon">💬</span>
+                        Hablar por WhatsApp
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <div class="dashboard-preview">
+                    <div class="dashboard-header">
+                        <div class="dashboard-controls">
+                            <span class="control red"></span>
+                            <span class="control yellow"></span>
+                            <span class="control green"></span>
+                        </div>
+                        <h3>Dashboard CRM Lite</h3>
+                    </div>
+                    <div class="dashboard-content">
+                        <div class="metric-card">
+                            <div class="metric-value">€24,891</div>
+                            <div class="metric-label">Ingresos este mes</div>
+                            <div class="metric-trend positive">+34%</div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-value">89%</div>
+                            <div class="metric-label">Clientes que regresan</div>
+                            <div class="metric-trend positive">+67%</div>
+                        </div>
+                        <div class="rfm-heatmap">
+                            <div class="heatmap-title">Segmentación RFM</div>
+                            <div class="heatmap-grid">
+                                <div class="heatmap-cell high"></div>
+                                <div class="heatmap-cell medium"></div>
+                                <div class="heatmap-cell high"></div>
+                                <div class="heatmap-cell low"></div>
+                                <div class="heatmap-cell medium"></div>
+                                <div class="heatmap-cell high"></div>
+                                <div class="heatmap-cell medium"></div>
+                                <div class="heatmap-cell high"></div>
+                                <div class="heatmap-cell low"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Problem Section -->
+    <section class="problem-section">
+        <div class="container">
+            <h2 class="section-title">La Dolorosa Realidad que Vives Cada Día</h2>
+            
+            <div class="problem-grid">
+                <div class="problem-card">
+                    <div class="problem-icon">😞</div>
+                    <h3>Clientes Fantasma</h3>
+                    <p>Tienen una experiencia increíble, prometen regresar "pronto"... y nunca más los vuelves a ver. <strong>Tu trabajo perfecto se evapora sin generar lealtad.</strong></p>
+                </div>
+                
+                <div class="problem-card">
+                    <h3>Marketing a Ciegas</h3>
+                    <div class="problem-icon">🎯</div>
+                    <p>Gastas en publicidad esperando atraer nuevos clientes, pero <strong>no sabes qué funciona realmente</strong> ni cómo hacer que regresen los que ya conocen tu calidad.</p>
+                </div>
+                
+                <div class="problem-card">
+                    <div class="problem-icon">💸</div>
+                    <h3>Dinero que se Va</h3>
+                    <p>Cada cliente perdido son <strong>cientos de euros en ingresos futuros</strong> que se desvanecen. El costo de adquirir un cliente nuevo es 7 veces mayor que retener uno existente.</p>
+                </div>
+                
+                <div class="problem-card">
+                    <div class="problem-icon">🤷</div>
+                    <h3>Sin Datos Claros</h3>
+                    <p>No tienes idea de quiénes son realmente tus mejores clientes, qué los motiva a regresar, o <strong>cómo crear experiencias que los enamoren de tu marca.</strong></p>
+                </div>
+            </div>
+            
+            <div class="problem-story">
+                <blockquote>
+                    "Trabajaba 14 horas al día creando experiencias increíbles. Los clientes salían sonriendo, prometiendo regresar... pero el 70% nunca lo hacía. Me sentía como si estuviera llenando un balde con agujeros."
+                    <cite>— María González, Propietaria de Restaurante Los Naranjos</cite>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section class="solution-section">
+        <div class="container">
+            <div class="solution-intro">
+                <h2 class="section-title">La Metodología PAS-E: El Sistema que Cambia Todo</h2>
+                <p class="solution-subtitle">
+                    No se trata de tecnología complicada. Se trata de un sistema probado que transforma cada interacción en una oportunidad de crear clientes de por vida.
+                </p>
+            </div>
+            
+            <div class="pase-methodology">
+                <div class="methodology-step">
+                    <div class="step-icon">🔐</div>
+                    <h3>P - Permisos</h3>
+                    <p>Convierte cada visita en un permiso para comunicarte. <strong>Captura datos de manera natural</strong> sin ser invasivo — WiFi, reservas, promociones especiales.</p>
+                    <div class="step-result">→ Base de datos que crece automáticamente</div>
+                </div>
+                
+                <div class="methodology-step">
+                    <div class="step-icon">📊</div>
+                    <h3>A - Atribución</h3>
+                    <p>Conecta cada euro gastado con su origen real. <strong>Google Analytics 4 integrado</strong> te muestra qué campañas generan clientes que realmente regresan.</p>
+                    <div class="step-result">→ Marketing con ROI medible</div>
+                </div>
+                
+                <div class="methodology-step">
+                    <div class="step-icon">🎯</div>
+                    <h3>S - Señales</h3>
+                    <p>Identifica patrones de comportamiento antes de que sea tarde. <strong>RFM automático</strong> (Recencia, Frecuencia, Valor Monetario) segmenta tus clientes por valor real.</p>
+                    <div class="step-result">→ Anticipas necesidades y prevenes abandono</div>
+                </div>
+                
+                <div class="methodology-step">
+                    <div class="step-icon">✨</div>
+                    <h3>E - Experiencias</h3>
+                    <p>Crea arquetipos de clientes y diseña journeys personalizados. <strong>Cada cliente recibe la experiencia perfecta</strong> basada en su perfil y comportamiento.</p>
+                    <div class="step-result">→ Clientes que se sienten únicos y regresan</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Transformation Section -->
+    <section class="transformation-section">
+        <div class="container">
+            <h2 class="section-title">El Antes y Después que Cambió Su Negocio</h2>
+            
+            <div class="case-study">
+                <div class="before-after">
+                    <div class="before">
+                        <h3>ANTES (Con Sistema Tradicional)</h3>
+                        <div class="metrics">
+                            <div class="metric-item negative">
+                                <span class="metric-number">32%</span>
+                                <span class="metric-desc">Clientes que regresaban</span>
+                            </div>
+                            <div class="metric-item negative">
+                                <span class="metric-number">€89</span>
+                                <span class="metric-desc">Valor promedio por cliente</span>
+                            </div>
+                            <div class="metric-item negative">
+                                <span class="metric-number">€2,400</span>
+                                <span class="metric-desc">Costo mensual en marketing</span>
+                            </div>
+                        </div>
+                        <div class="situation">
+                            <p><strong>Restaurante "El Mediterráneo"</strong> - Valencia</p>
+                            <p>"Teníamos clientes satisfechos pero no sabíamos cómo hacer que regresaran. Gastábamos en redes sociales sin ver resultados claros."</p>
+                        </div>
+                    </div>
+                    
+                    <div class="arrow">
+                        <span>→</span>
+                    </div>
+                    
+                    <div class="after">
+                        <h3>DESPUÉS (Con CRM Lite + PAS-E)</h3>
+                        <div class="metrics">
+                            <div class="metric-item positive">
+                                <span class="metric-number">89%</span>
+                                <span class="metric-desc">Clientes que regresan</span>
+                            </div>
+                            <div class="metric-item positive">
+                                <span class="metric-number">€267</span>
+                                <span class="metric-desc">Valor promedio por cliente</span>
+                            </div>
+                            <div class="metric-item positive">
+                                <span class="metric-number">€1,200</span>
+                                <span class="metric-desc">Costo mensual en marketing</span>
+                            </div>
+                        </div>
+                        <div class="situation">
+                            <p><strong>Resultados en 8 semanas</strong></p>
+                            <p>"Ahora conocemos a nuestros clientes por nombre, sabemos qué les gusta, y creamos experiencias que los hacen sentir especiales. Los ingresos crecieron 284%."</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <div class="container">
+            <h2 class="section-title">Todo lo que Necesitas en Una Sola Plataforma</h2>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Dashboard Visual Inteligente</h3>
+                    <p>KPIs en tiempo real, análisis RFM automático con heatmaps, y métricas que realmente importan para tu negocio.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🔄</div>
+                    <h3>Integración GA4 Automática</h3>
+                    <p>Conecta Google Analytics 4 sin código. Atribución real de campañas y seguimiento de conversiones.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🎭</div>
+                    <h3>Arquetipos de Cliente</h3>
+                    <p>Segmentación automática basada en comportamiento. Conoce a "El Explorador Gastronómico" vs "El Cliente Familiar".</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🗺️</div>
+                    <h3>Customer Journey Mapping</h3>
+                    <p>Visualiza el camino de cada cliente desde el primer contacto hasta la fidelización completa.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>Implementación Simple</h3>
+                    <p>No necesitas equipo técnico. Configuración en 30 minutos, resultados en 45 días.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Datos Seguros y Privados</h3>
+                    <p>Cumple GDPR, datos encriptados, y procesamiento local. Tu información nunca sale de tu control.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof Section -->
+    <section class="testimonials-section">
+        <div class="container">
+            <h2 class="section-title">Historias Reales de Transformación</h2>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"En 3 meses, nuestros clientes VIP aumentaron de 12 a 89. El sistema nos ayudó a identificar patrones que nunca habríamos visto solos. Ahora cada cliente se siente único."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <h4>Carlos Mendoza</h4>
+                            <span>Hotel Boutique San Sebastián</span>
+                        </div>
+                        <div class="testimonial-results">+340% ingresos recurrentes</div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Dejé de adivinar qué promociones funcionan. Ahora sé exactamente qué ofrecer a cada tipo de cliente y cuándo. Mi costo de marketing se redujo a la mitad."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <h4>Ana Ruiz</h4>
+                            <span>Bar-Restaurante La Esquina - Madrid</span>
+                        </div>
+                        <div class="testimonial-results">-50% costo marketing</div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"El RFM automático me mostró que tenía clientes de alto valor que estaba ignorando. Ahora tengo un programa VIP que genera €4,000 extra al mes."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-info">
+                            <h4>Roberto Silva</h4>
+                            <span>Restaurante Porto - Barcelona</span>
+                        </div>
+                        <div class="testimonial-results">€4,000 extra/mes</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="contact-form">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">¿Listo para Transformar Tu Negocio?</h2>
+                <p class="cta-subtitle">
+                    Únete a más de 500 establecimientos que ya están multiplicando sus ingresos con CRM Lite.
+                    <strong>Implementación gratuita y resultados garantizados en 45 días.</strong>
+                </p>
+                
+                <div class="cta-benefits">
+                    <div class="benefit-item">
+                        <span class="benefit-icon">✅</span>
+                        <span>Configuración gratuita por expertos</span>
+                    </div>
+                    <div class="benefit-item">
+                        <span class="benefit-icon">✅</span>
+                        <span>Soporte 24/7 durante tu primer mes</span>
+                    </div>
+                    <div class="benefit-item">
+                        <span class="benefit-icon">✅</span>
+                        <span>Garantía de resultados o tu dinero de vuelta</span>
+                    </div>
+                </div>
+                
+                <div class="cta-form-container">
+                    <form class="contact-form" id="contact-form-element">
+                        <h3>Recibe Tu Análisis Personalizado Gratuito</h3>
+                        <p class="form-subtitle">En 24 horas tendrás un reporte específico para tu establecimiento</p>
+                        
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Tu nombre completo" required>
+                            <input type="email" id="email" name="email" placeholder="correo@turestaurante.com" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" placeholder="Teléfono (incluye WhatsApp)" required>
+                            <select id="business-type" name="businessType" required>
+                                <option value="">Tipo de establecimiento</option>
+                                <option value="restaurante">Restaurante</option>
+                                <option value="bar">Bar / Tapas</option>
+                                <option value="hotel">Hotel / Hostal</option>
+                                <option value="cafeteria">Cafetería</option>
+                                <option value="otro">Otro</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group full-width">
+                            <input type="text" id="business-name" name="businessName" placeholder="Nombre de tu establecimiento" required>
+                        </div>
+                        
+                        <div class="form-group full-width">
+                            <select id="monthly-revenue" name="monthlyRevenue" required>
+                                <option value="">Facturación mensual aproximada</option>
+                                <option value="0-5000">€0 - €5,000</option>
+                                <option value="5000-15000">€5,000 - €15,000</option>
+                                <option value="15000-30000">€15,000 - €30,000</option>
+                                <option value="30000-50000">€30,000 - €50,000</option>
+                                <option value="50000+">€50,000+</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group full-width">
+                            <textarea id="challenge" name="challenge" placeholder="¿Cuál es tu mayor desafío para fidelizar clientes? (opcional)" rows="3"></textarea>
+                        </div>
+                        
+                        <div class="form-privacy">
+                            <label class="privacy-checkbox">
+                                <input type="checkbox" id="privacy" name="privacy" required>
+                                <span class="checkmark"></span>
+                                Acepto recibir información comercial y confirmo que he leído la <a href="#" target="_blank">política de privacidad</a>
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="btn-primary form-submit">
+                            <span class="btn-text">Obtener Mi Análisis Gratuito</span>
+                            <span class="btn-loading" style="display: none;">Enviando...</span>
+                        </button>
+                        
+                        <p class="form-guarantee">
+                            🔒 Información 100% segura. No spam, solo valor.
+                        </p>
+                    </form>
+                    
+                    <div class="contact-alternatives">
+                        <p class="alternatives-title">¿Prefieres hablar directamente?</p>
+                        <div class="contact-options">
+                            <a href="#" class="contact-option whatsapp-option" id="whatsapp-main">
+                                <span class="option-icon">💬</span>
+                                <div class="option-content">
+                                    <strong>WhatsApp Directo</strong>
+                                    <span>Respuesta inmediata</span>
+                                </div>
+                            </a>
+                            <a href="tel:+34900123456" class="contact-option phone-option">
+                                <span class="option-icon">📞</span>
+                                <div class="option-content">
+                                    <strong>+34 900 123 456</strong>
+                                    <span>L-V 9:00-18:00</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>CRM Lite</h3>
+                    <p>Transformando la industria hotelera, una experiencia a la vez.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Producto</h4>
+                    <a href="#metodologia">Metodología PAS-E</a>
+                    <a href="#pricing">Precios</a>
+                    <a href="#demo">Demo</a>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Soporte</h4>
+                    <a href="#help">Centro de Ayuda</a>
+                    <a href="#setup">Guía de Configuración</a>
+                    <a href="#contact">Contacto</a>
+                </div>
+                
+                <div class="footer-legal">
+                    <h4>Legal</h4>
+                    <a href="#privacy">Privacidad</a>
+                    <a href="#terms">Términos</a>
+                    <a href="#gdpr">GDPR</a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 CRM Lite. Todos los derechos reservados. | Hecho con ❤️ para la industria hotelera.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -8,6 +8,7 @@ export async function fetchGa4Report(params: {
   startDate: string
   endDate: string
   proxyUrl?: string
+  eventName?: string
 }): Promise<{ trend: TrendPoint[]; channels: ChannelPoint[] }> {
   const url = (params.proxyUrl || GA4_PROXY_URL)
   if (!url) throw new Error('No está configurada la URL del proxy GA4 (VITE_GA4_PROXY_URL)')
@@ -15,7 +16,7 @@ export async function fetchGa4Report(params: {
   const res = await fetch(url, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ propertyId: params.propertyId, startDate: params.startDate, endDate: params.endDate })
+    body: JSON.stringify({ propertyId: params.propertyId, startDate: params.startDate, endDate: params.endDate, eventName: params.eventName })
   })
   if (!res.ok) throw new Error(`GA4 proxy devolvió ${res.status}`)
   const data = await res.json()

@@ -10,10 +10,11 @@ exports.handler = async function(event) {
       return { statusCode: 405, body: 'Method Not Allowed' }
     }
     const body = JSON.parse(event.body || '{}')
-    const { propertyId, startDate, endDate } = body
+    const { propertyId, startDate, endDate, eventName } = body
     if (!propertyId || !startDate || !endDate) {
       return { statusCode: 400, body: JSON.stringify({ error: 'Faltan params: propertyId, startDate, endDate' }) }
     }
+    const reserveEventName = (eventName && String(eventName)) || process.env.RESERVE_EVENT_NAME || 'reserve_submit'
 
     const clientEmail = process.env.GA4_CLIENT_EMAIL
     const privateKeyRaw = process.env.GA4_PRIVATE_KEY
@@ -48,7 +49,7 @@ exports.handler = async function(event) {
       dimensionFilter: {
         filter: {
           fieldName: 'eventName',
-          stringFilter: { matchType: 'EXACT', value: 'reserve_submit' }
+          stringFilter: { matchType: 'EXACT', value: reserveEventName }
         }
       }
     })
@@ -84,7 +85,7 @@ exports.handler = async function(event) {
       dateRanges: [{ startDate, endDate }],
       dimensions: [{ name: 'sessionDefaultChannelGroup' }],
       metrics: [{ name: 'eventCount' }],
-      dimensionFilter: { filter: { fieldName: 'eventName', stringFilter: { matchType: 'EXACT', value: 'reserve_submit' } } }
+      dimensionFilter: { filter: { fieldName: 'eventName', stringFilter: { matchType: 'EXACT', value: reserveEventName } } }
     })
     const sessByCh = new Map()
     for (const row of channelsSessions.rows || []) {

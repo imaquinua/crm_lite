@@ -48,7 +48,9 @@ const days = Array.from({ length: 14 }).map((_, i) => {
 const channels = ["Organic", "Paid Social", "Paid Search", "Direct", "Referral", "Email"] as const;
 type Channel = typeof channels[number];
 
-const channelRows: { channel: Channel; sessions: number; reserves: number; convC: number }[] = channels.map((c) => {
+type ChannelRow = { channel: string; sessions: number; reserves: number; convC: number };
+
+const channelRows: ChannelRow[] = (channels as readonly string[]).map((c) => {
   const sessions = 400 + Math.round(Math.random() * 600);
   const reserves = Math.max(1, 15 + Math.round(Math.random() * 40));
   const convC = reserves / Math.max(1, sessions);

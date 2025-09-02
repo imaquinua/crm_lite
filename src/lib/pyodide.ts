@@ -12,7 +12,7 @@ export function usePyodideLazy() {
       const script = document.createElement('script')
       script.src = 'https://cdn.jsdelivr.net/pyodide/v0.26.2/full/pyodide.js'
       script.async = true
-      script.onload = resolve
+      script.onload = () => resolve()
       script.onerror = () => reject(new Error('No se pudo cargar Pyodide'))
       document.body.appendChild(script)
     })

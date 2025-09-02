@@ -13,6 +13,7 @@ export default function DataConnector({
   const [startDate, setStartDate] = useState('2025-08-01')
   const [endDate, setEndDate] = useState('2025-08-31')
   const [proxyUrl, setProxyUrl] = useState<string>('')
+  const [eventName, setEventName] = useState<string>('reserve_submit')
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState<string | null>(null)
 
@@ -27,7 +28,7 @@ export default function DataConnector({
     setError(null)
     setLoading(true)
     try {
-      const { trend, channels } = await fetchGa4Report({ propertyId, startDate, endDate, proxyUrl: proxyUrl || undefined })
+      const { trend, channels } = await fetchGa4Report({ propertyId, startDate, endDate, proxyUrl: proxyUrl || undefined, eventName })
       onTrend(trend)
       onChannels(channels)
       localStorage.setItem('ga4_property', propertyId)
@@ -46,10 +47,11 @@ export default function DataConnector({
         <strong>Fuentes de datos</strong>
         <span className="text-xs ml-1 opacity-70">(opcional) Conecta GA4</span>
       </div>
-      <div className="mt-2 grid grid-cols-1 sm:grid-cols-4 gap-2 text-xs" style={{ color: '#A3A9A6' }}>
+      <div className="mt-2 grid grid-cols-1 sm:grid-cols-5 gap-2 text-xs" style={{ color: '#A3A9A6' }}>
         <input className="px-2 py-1 rounded border bg-transparent" placeholder="Property ID (GA4)" value={propertyId} onChange={(e) => setPropertyId(e.target.value)} style={{ borderColor: '#2B302F', color: '#F3EFE7' }} />
         <input className="px-2 py-1 rounded border bg-transparent" type="date" value={startDate} onChange={(e) => setStartDate(e.target.value)} style={{ borderColor: '#2B302F', color: '#F3EFE7' }} />
         <input className="px-2 py-1 rounded border bg-transparent" type="date" value={endDate} onChange={(e) => setEndDate(e.target.value)} style={{ borderColor: '#2B302F', color: '#F3EFE7' }} />
+        <input className="px-2 py-1 rounded border bg-transparent" placeholder="Evento reserva (GA4)" value={eventName} onChange={(e) => setEventName(e.target.value)} style={{ borderColor: '#2B302F', color: '#F3EFE7' }} />
         <input className="px-2 py-1 rounded border bg-transparent" placeholder="Proxy URL (si no usas VITE_GA4_PROXY_URL)" value={proxyUrl} onChange={(e) => setProxyUrl(e.target.value)} style={{ borderColor: '#2B302F', color: '#F3EFE7' }} />
       </div>
       <div className="mt-2 flex items-center gap-2">
